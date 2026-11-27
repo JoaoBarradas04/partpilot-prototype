@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PartPilot — Demonstrator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="ttip" id="ttip"></div>
+
+<header class="topbar"><div class="wrap">
+  <div class="brand">
+    <span class="mk"><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 11.5 8 3l5 8.5" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/><path d="M5.6 9.4h4.8" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+    PartPilot
+  </div>
+  <nav class="tabs" role="tablist">
+    <button class="tab" role="tab" data-view="journey" aria-selected="true">1 · User journey</button>
+    <button class="tab" role="tab" data-view="prototype" aria-selected="false">2 · Prototype</button>
+    <button class="tab" role="tab" data-view="dashboard" aria-selected="false">3 · Dashboard</button>
+  </nav>
+  <span class="tag">IS-116 · Demonstrator</span>
+</div></header>
+
+<main class="wrap">
+
+<!-- ============ 1. JOURNEY ============ -->
+<section class="view on" id="journey">
+  <div class="lead">
+    <div class="eyebrow">Storyboard</div>
+    <h1>Sara's first build, from first search to recommending us</h1>
+    <p>Sara is 19, starts university, wants a PC that runs the games she plays with friends and handles coursework, has about 12 000 NOK and has never opened a case. She is the lynchpin: without her there is no traffic for retailers and no reason for a specialist to take part. Each panel below is one step of the customer funnel, with the customer-network behaviour it puts into action.</p>
+  </div>
+
+  <div class="ribbon" id="ribbon"></div>
+  <div class="board" id="board"></div>
+
+  <div class="legendbar">
+    <span><span class="dot" style="background:var(--accent)"></span>Panels marked <b>risk</b> are where most of the journey can break — and where analytics and the A/B test look first.</span>
+  </div>
+</section>
+
+<!-- ============ 2. PROTOTYPE ============ -->
+<section class="view" id="prototype">
+  <div class="lead">
+    <div class="eyebrow">Demonstrator</div>
+    <h1>The screens that carry the concept</h1>
+    <p>Only the screens the lynchpin actually needs, in the order she meets them. The <b>mobile app</b> has the eight steps of her journey, and screen 3 switches live between the two versions of our A/B test. The <b>website</b> has the two pages that do the work on a big screen, and a switch that marks the layout hierarchy from session V: main message to the target group, nudging beside it, the other sides of the platform last. The <b>specialist app</b> follows the attractor's own journey, because a two-sided platform that only demonstrates one side is demonstrating half a platform. Every value-added service in Table 6 of the report is somewhere in these screens, and the panel beside each one names it.</p>
+  </div>
+
+  <div class="modebar" id="modebar">
+    <button class="on" data-m="phone">Mobile app</button>
+    <button data-m="desktop">Website</button>
+    <button data-m="spec">Specialist app</button>
+  </div>
+
+  <div id="modePhone"><div class="protogrid">
+    <div class="steplist" id="steplist"></div>
+
+    <div class="phone">
+      <div class="screen" id="screen">
+        <div class="statusbar"><span>09:41</span><span class="dots">▮▮▮ ⌃ ▰</span></div>
+        <div class="appbar">
+          <span class="mk"><svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M3 11.5 8 3l5 8.5" stroke="#fff" stroke-width="1.9" stroke-linejoin="round"/><path d="M5.6 9.4h4.8" stroke="#fff" stroke-width="1.9" stroke-linecap="round"/></svg></span>
+          <b>PartPilot</b><span class="right" id="scTag">Guides</span>
+        </div>
+
+        <!-- 1 ATTENTION -->
+        <div class="sc on" data-sc="1">
+          <h2 class="big">Tell us what the PC is for. We explain every part.</h2>
+          <p class="sub">Built for first-time builders. Three questions, no account, and a verified specialist checks the build before you spend anything.</p>
+          <button class="btn">Start my build</button>
+          <button class="btn alt">See an example build for 12 000 kr</button>
+          <div class="sbox flat">
+            <div class="trust"><span class="avatar">★</span><div><b>4.8</b> from 1 240 checked builds<br><span class="tiny">“I understood what I was buying for the first time.”</span></div></div>
+          </div>
+          <div class="sbox">
+            <div class="rowline"><b style="font-size:13.5px">Got a build link from a friend?</b></div>
+            <p class="tiny" style="margin-top:4px">Paste it here — it opens straight in the builder, nothing to sign up for.</p>
+          </div>
+          <p class="tiny">Beginner guides: <span style="color:var(--brand)">What parts do I need for a gaming PC? · Is 16 GB enough? · What can I get for 12 000 kr?</span></p>
+        </div>
+
+        <!-- 2 ASSESSMENT / form -->
+        <div class="sc" data-sc="2">
+          <div class="progress"><i class="on"></i><i class="on"></i><i></i></div>
+          <h2>What is the computer for?</h2>
+          <div class="pillrow">
+            <span class="pill on">Gaming with friends</span><span class="pill">Studies &amp; office</span>
+            <span class="pill">Video editing</span><span class="pill">Streaming</span>
+          </div>
+          <div class="sbox">
+            <div class="rowline"><b style="font-size:13.5px">Budget</b><span class="price" style="font-size:15px">12 000 kr</span></div>
+            <div class="slider"><i></i><b></b></div>
+            <div class="rowline tiny"><span>8 000</span><span>20 000</span></div>
+          </div>
+          <div class="sbox">
+            <b style="font-size:13.5px">Anything you already own?</b>
+            <div class="check"><span class="bx on">✓</span><span>Monitor — 1080p, 144 Hz</span></div>
+            <div class="check"><span class="bx"></span><span>Keyboard and mouse</span></div>
+            <div class="check"><span class="bx"></span><span>Nothing yet</span></div>
+            <div class="badge-eco" style="margin-top:9px">♻ We say what is worth keeping</div>
+            <p class="tiny" style="margin-top:5px">Your monitor is fine for what you want to do, so it stays out of the budget. The cheapest part is the one you do not buy twice.</p>
+          </div>
+          <button class="btn">Show my build</button>
+          <p class="tiny">We build around your purpose, your budget and the parts you already have — not around a parts catalogue.</p>
+        </div>
+
+        <!-- 3 BUILD with A/B -->
+        <div class="sc" data-sc="3">
+          <div class="abtoggle" id="abToggle">
+            <button data-v="A">A · specs</button>
+            <button class="on" data-v="B">B · plain reasons</button>
+          </div>
+          <h2>Your build, 11 840 kr</h2>
+          <div class="rowline"><span class="badge-ok">✓ Within budget</span><span class="badge-ai">◆ AI compatibility check</span></div>
+          <div class="sbox" id="partList"></div>
+          <div class="rowline"><b class="price" style="font-size:17px">Total 11 840 kr</b><span class="tiny">8 parts · 2 retailers</span></div>
+          <button class="btn">Save this build</button>
+          <button class="btn alt">Ask a specialist to check it</button>
+          <div class="sbox flat">
+            <div class="badge-ai">◆ Ask a follow-up</div>
+            <div class="cmsg me"><span class="av">S</span><span class="bub">Can I add a second screen later?</span></div>
+            <div class="cmsg"><span class="av">◆</span><span class="bub">Yes. This graphics card has three outputs, so a second screen needs only a cable. Nothing else in the build has to change.</span></div>
+            <p class="tiny" style="margin-top:9px">Answered from our compatibility rule base and 1 240 validated builds, never from the open web. Anything it cannot answer goes to a specialist instead of being guessed.</p>
+          </div>
+        </div>
+
+        <!-- 4 SAVE / SHARE -->
+        <div class="sc" data-sc="4">
+          <h2>Build saved. No account needed.</h2>
+          <div class="sbox flat">
+            <p class="tiny">Your link</p>
+            <div class="rowline" style="margin-top:3px"><b style="font-size:14.5px">partpilot.no/b/7KQ2</b><span style="color:var(--brand);font-weight:600;font-size:13px">Copy</span></div>
+          </div>
+          <button class="btn alt">Send to someone who knows PCs</button>
+          <div class="sbox">
+            <div class="rowline"><b style="font-size:13.5px">Tell me if the price drops</b><span class="bx on" style="width:34px;height:20px;border-radius:999px;background:var(--good);border-color:var(--good);display:grid;place-items:center;color:#fff;font-size:11px">on</span></div>
+            <p class="tiny" style="margin:6px 0 8px">One e-mail, only about these parts. You can stop it from the e-mail itself.</p>
+            <div class="sbox" style="padding:9px 11px"><span class="tiny">sara.n@uia.no</span></div>
+            <p class="tiny" style="margin-top:7px">We ask before we send anything — consent is explicit, never pre-ticked.</p>
+          </div>
+          <div class="sbox">
+            <b style="font-size:13.5px">Comments on your link</b>
+            <div class="cmsg"><span class="av">P</span><span class="bub"><b>Pappa</b> · 2 days ago<br>650 W is the right size, do not go lower. The rest looks sensible to me.</span></div>
+            <div class="cmsg"><span class="av">EM</span><span class="bub"><b>Emma</b> · yesterday<br>I have the same case. Easy to build in.</span></div>
+            <p class="tiny" style="margin-top:9px">Anyone with the link can comment. No account needed, and comments stay with the build.</p>
+          </div>
+          <div class="sbox flat">
+            <b style="font-size:13.5px">Come back any time</b>
+            <p class="tiny" style="margin-top:4px">The link keeps the build, your budget and the monitor you already own.</p>
+          </div>
+        </div>
+
+        <!-- 5 SPECIALIST -->
+        <div class="sc" data-sc="5">
+          <h2>Checked by a verified specialist</h2>
+          <div class="sbox">
+            <div class="trust"><span class="avatar">MH</span><div><b>Marius H.</b> <span class="badge-ok" style="padding:3px 6px">✓ Verified</span><br><span class="tiny">Retail technician, Kristiansand · 4.9 ★ (212 checks) · answers in ~5 h</span></div></div>
+          </div>
+          <div class="sbox" style="border-color:#bfdcc8;background:#f7fcf8">
+            <div class="rowline"><span class="badge-ok">✓ Build approved</span><span class="tiny">answered in 5 h 20 m</span></div>
+            <p style="font-size:13.4px;margin-top:9px">“Good match for 1080p at 144 Hz. I would swap the case fan for the quieter one — same price. The power supply has room for a bigger graphics card in two years.”</p>
+          </div>
+          <div class="sbox flat">
+            <div class="badge-ai">◆ Pre-checked automatically</div>
+            <p class="tiny" style="margin-top:6px">Standard builds are validated by the rule base in seconds; only unusual ones wait for a person. That is what keeps the queue at hours instead of days.</p>
+          </div>
+          <div class="sbox">
+            <b style="font-size:13.5px">Ask Marius about the build</b>
+            <div class="cmsg me"><span class="av">S</span><span class="bub">Is the quieter fan worth the swap?</span></div>
+            <div class="cmsg"><span class="av">MH</span><span class="bub">Yes — same price, and you will hear the difference at night. I have changed it on the list.</span></div>
+            <p class="tiny" style="margin-top:9px">A short chat about this build, not an open support line.</p>
+          </div>
+          <div class="sbox">
+            <div class="rowline"><b style="font-size:13.5px">Want someone with you when you build it?</b></div>
+            <p class="tiny" style="margin:4px 0 9px">30 minutes by video with a verified specialist while you assemble. 290 kr, held by PartPilot and paid out only after you confirm the session took place.</p>
+            <button class="btn alt" style="padding:11px">Book a live build session</button>
+          </div>
+          <button class="btn">Continue with the approved build</button>
+          <p class="tiny">The specialist's confirmation stays on the build and travels with the link you share.</p>
+        </div>
+
+        <!-- 6 ACTION / buy -->
+        <div class="sc" data-sc="6">
+          <h2>Buy the 8 parts</h2>
+          <div class="sbox">
+            <div class="rowline"><b style="font-size:14px">Komplett</b><span class="price" style="font-weight:600">7 310 kr</span></div>
+            <p class="tiny" style="margin-top:2px">5 parts · all in stock · delivery 2–4 days</p>
+            <button class="btn" style="margin-top:11px">Go to Komplett</button>
+          </div>
+          <div class="sbox">
+            <div class="rowline"><b style="font-size:14px">Proshop</b><span class="price" style="font-weight:600">4 530 kr</span></div>
+            <p class="tiny" style="margin-top:2px">3 parts · all in stock · delivery 3–5 days</p>
+            <button class="btn alt" style="margin-top:11px">Go to Proshop</button>
+          </div>
+          <div class="rowline"><b class="price" style="font-size:17px">Total 11 840 kr</b><span class="badge-ok">✓ 160 kr under budget</span></div>
+          <div class="sbox">
+            <b style="font-size:13.5px">Prefer to buy somewhere else?</b>
+            <p class="tiny" style="margin:4px 0 9px">Export the list and take it to any shop, online or on the street. The build is yours, and it works just as well where we earn nothing.</p>
+            <div style="display:flex;gap:8px"><button class="btn alt" style="padding:11px">Export as PDF</button><button class="btn alt" style="padding:11px">Copy as text</button></div>
+          </div>
+          <div class="sbox flat">
+            <p class="tiny">PartPilot earns a commission from these retailers. It does not change your price, and it does not decide which parts we recommend — the build is the same whether you buy here or anywhere else.</p>
+          </div>
+        </div>
+
+        <!-- 7 LOYALTY -->
+        <div class="sc" data-sc="7">
+          <h2>Your parts arrived. Let's put it together.</h2>
+          <p class="sub">A checklist for your exact parts — not a generic guide.</p>
+          <div class="sbox">
+            <div class="check"><span class="bx on">✓</span><span>Mount the CPU in the motherboard</span></div>
+            <div class="check"><span class="bx on">✓</span><span>Click in both RAM sticks — slots 2 and 4</span></div>
+            <div class="check"><span class="bx on">✓</span><span>Screw the motherboard into the case</span></div>
+            <div class="check"><span class="bx"></span><span>Connect the 24-pin and 8-pin power cables</span></div>
+            <div class="check"><span class="bx"></span><span>Seat the graphics card and plug in its power</span></div>
+            <p class="tiny" style="margin-top:8px">3 of 9 done · about 40 minutes left</p>
+          </div>
+          <div class="sbox" style="border-color:#f0dcc9;background:#fdf8f3">
+            <b style="font-size:14.5px">Did the computer start?</b>
+            <p class="tiny" style="margin:4px 0 10px">This is the moment people give up. Tell us either way.</p>
+            <div style="display:flex;gap:8px"><button class="btn" style="padding:11px">Yes, it works</button><button class="btn alt" style="padding:11px">Not yet — help me</button></div>
+          </div>
+          <div class="sbox">
+            <b style="font-size:13.5px">If a part we validated does not fit</b>
+            <p class="tiny" style="margin-top:4px">We take the return up with the retailer ourselves. We said it would work, so it is our problem before it is yours.</p>
+          </div>
+          <div class="sbox flat">
+            <div class="rowline"><b style="font-size:13.5px">Stuck halfway?</b><span class="price" style="font-size:13.5px">290 kr</span></div>
+            <p class="tiny" style="margin-top:4px">Book 30 minutes by video with Marius. The fee is held until you confirm the session took place.</p>
+          </div>
+        </div>
+
+        <!-- 8 AMBASSADOR -->
+        <div class="sc" data-sc="8">
+          <h2>It works. How did we do?</h2>
+          <div class="sbox">
+            <b style="font-size:13.5px">The build</b>
+            <p style="font-size:20px;margin-top:4px">★ ★ ★ ★ ★</p>
+            <div style="border-top:1px dashed var(--line);margin-top:10px;padding-top:10px">
+              <b style="font-size:13.5px">Marius H., the specialist</b>
+              <p style="font-size:20px;margin-top:4px">★ ★ ★ ★ ★</p>
+            </div>
+            <p class="tiny" style="margin-top:8px">Anything that did not fit or did not work? It goes back to the specialist and into the compatibility rules, so the next build is better.</p>
+          </div>
+          <button class="btn acc">Post my build to the gallery</button>
+          <p class="tiny">Posted with Marius credited, and with the link you can send to a friend.</p>
+          <div class="sbox">
+            <div class="badge-eco">♻ The parts you are replacing</div>
+            <div class="check"><span class="bx on">✓</span><span><b>Your monitor</b> — kept. It was never in the budget.</span></div>
+            <div class="check"><span class="bx"></span><span><b>Old laptop</b> — still fine for lectures. Keep it rather than sell it.</span></div>
+            <div class="check"><span class="bx"></span><span><b>Old hard drive</b> — sell it in the build gallery, or hand it in at any Komplett or Elkjøp store for recycling.</span></div>
+            <p class="tiny" style="margin-top:7px">Fewer parts bought twice, and fewer thrown away: UN goal 12, responsible consumption and production.</p>
+          </div>
+          <div class="sbox flat">
+            <div class="badge-ai">◆ Saved for later</div>
+            <b style="display:block;margin-top:7px;font-size:13.5px">Upgrade path</b>
+            <p class="tiny" style="margin-top:3px">In about two years a new graphics card will do more than a new computer. We will keep this build and tell you when that is worth it.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="annot" id="annot"></div>
+  </div></div>
+
+  <div id="modeSpec" hidden><div class="protogrid">
+    <div class="steplist" id="sSteplist"></div>
+
+    <div class="phone">
+      <div class="screen" id="sScreen">
+        <div class="statusbar"><span>09:41</span><span class="dots">▮▮▮ ⌃ ▰</span></div>
+        <div class="appbar">
+          <span class="mk" style="background:#0f4a96"><svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M3 11.5 8 3l5 8.5" stroke="#fff" stroke-width="1.9" stroke-linejoin="round"/><path d="M5.6 9.4h4.8" stroke="#fff" stroke-width="1.9" stroke-linecap="round"/></svg></span>
+          <b>PartPilot <span style="font-weight:500;color:var(--ink3)">for specialists</span></b><span class="right" id="sTag"></span>
+        </div>
+
+        <!-- S1 SIGN-UP AND VERIFICATION -->
+        <div class="ssc on" data-sc="1">
+          <h2>Know your hardware? Put your name on it.</h2>
+          <p class="sub">Answer build requests from people who need you, and build a public rating out of it. Recruited from hobby communities, computer stores and IT programmes — before the platform is promoted to buyers.</p>
+          <div class="sbox">
+            <b style="font-size:13.5px">Where are you strong?</b>
+            <div class="pillrow" style="margin-top:9px">
+              <span class="pill on">Gaming builds</span><span class="pill on">AMD platforms</span>
+              <span class="pill">Workstations</span><span class="pill">Small form factor</span><span class="pill">Cooling</span>
+            </div>
+            <p class="tiny" style="margin-top:9px">Requests are matched to what you tick, so you never answer something outside your field.</p>
+          </div>
+          <div class="sbox">
+            <b style="font-size:13.5px">Short practical test</b>
+            <div class="check"><span class="bx on">✓</span><span>Six compatibility cases · passed 6/6</span></div>
+            <div class="check"><span class="bx on">✓</span><span>Identity confirmed</span></div>
+            <div class="check"><span class="bx on">✓</span><span>Ties to brands or retailers declared: works at Komplett</span></div>
+            <p class="tiny" style="margin-top:7px">Your employer is shown on your public profile. A declared tie is not a problem; an undeclared one is.</p>
+          </div>
+          <button class="btn">Start taking requests</button>
+        </div>
+
+        <!-- S2 QUEUE -->
+        <div class="ssc" data-sc="2">
+          <div class="rowline"><h2>Your queue</h2><span class="badge-ok">3 open</span></div>
+          <div class="sbox" style="border-color:#f0dcc9;background:#fdf8f3">
+            <div class="rowline"><b style="font-size:14px">Sara N. · gaming, 12 000 kr</b><span class="tiny">18 h 40 left</span></div>
+            <p class="tiny" style="margin-top:3px">Keeps a 1080p 144 Hz monitor · first build</p>
+            <div class="rowline" style="margin-top:9px"><span class="badge-ai">◆ Pre-checked: all parts fit</span><span class="tiny">needs judgement on purpose</span></div>
+            <button class="btn" style="margin-top:11px;padding:11px">Open this build</button>
+          </div>
+          <div class="sbox">
+            <div class="rowline"><b style="font-size:14px">Jonas B. · streaming, 15 200 kr</b><span class="tiny">22 h left</span></div>
+            <div class="rowline" style="margin-top:7px"><span class="badge-ai">◆ Pre-check flagged the case size</span></div>
+          </div>
+          <div class="sbox">
+            <div class="rowline"><b style="font-size:14px">Amina K. · studies, 9 400 kr</b><span class="tiny">23 h left</span></div>
+            <div class="rowline" style="margin-top:7px"><span class="badge-ok">✓ Standard build — auto-confirmed</span></div>
+            <p class="tiny" style="margin-top:5px">Here only so you can see it. 41% of builds never reach a person.</p>
+          </div>
+          <p class="tiny">The promise to the buyer is 24 hours. The counter is the promise, not a suggestion.</p>
+        </div>
+
+        <!-- S3 VALIDATE -->
+        <div class="ssc" data-sc="3">
+          <h2>Sara's build — 11 840 kr</h2>
+          <div class="sbox flat">
+            <div class="badge-ai">◆ What the rule base already checked</div>
+            <div class="check"><span class="bx on">✓</span><span>Socket, memory type and form factor all match</span></div>
+            <div class="check"><span class="bx on">✓</span><span>Power draw 412 W against a 650 W supply</span></div>
+            <div class="check"><span class="bx on">✓</span><span>Graphics card fits the case by 28 mm</span></div>
+            <p class="tiny" style="margin-top:7px">Left to you: is this the right computer for what she wants to do?</p>
+          </div>
+          <div class="sbox">
+            <b style="font-size:13.5px">Your answer</b>
+            <p style="font-size:13.3px;margin-top:7px;color:var(--ink2)">“Good match for 1080p at 144 Hz. I would swap the case fan for the quieter one — same price. The power supply has room for a bigger graphics card in two years.”</p>
+          </div>
+          <div style="display:flex;gap:8px"><button class="btn" style="padding:12px">Approve</button><button class="btn alt" style="padding:12px">Suggest a change</button></div>
+          <p class="tiny">Approving puts your name and rating on the build, and on every copy of it she shares.</p>
+        </div>
+
+        <!-- S4 REPUTATION -->
+        <div class="ssc" data-sc="4">
+          <div class="trust"><span class="avatar">MH</span><div><b>Marius H.</b> <span class="badge-ok" style="padding:3px 6px">✓ Verified</span><br><span class="tiny">Retail technician, Kristiansand · works at Komplett</span></div></div>
+          <div class="sbox">
+            <div class="rowline"><b style="font-size:13.5px">Rating</b><b class="price" style="font-size:17px">4.9 ★</b></div>
+            <div class="rowline" style="margin-top:6px"><span style="font-size:13.3px">Builds validated</span><span class="price">212</span></div>
+            <div class="rowline" style="margin-top:6px"><span style="font-size:13.3px">Median answer</span><span class="price">11 h 20</span></div>
+            <div class="rowline" style="margin-top:6px"><span style="font-size:13.3px">Builds that started first time</span><span class="price">96%</span></div>
+          </div>
+          <div class="sbox flat">
+            <b style="font-size:13.5px">From buyers</b>
+            <p style="font-size:13.2px;margin-top:6px">“Told me to spend less, not more. It started on the first try.” — Sara N.</p>
+          </div>
+          <div class="sbox">
+            <b style="font-size:13.5px">Live build sessions</b>
+            <p class="tiny" style="margin:4px 0 9px">30 minutes by video while they assemble. 290 kr, held by PartPilot until the buyer confirms the session took place.</p>
+            <div class="rowline"><span style="font-size:13.3px">This month</span><span class="price">4 sessions · 1 160 kr</span></div>
+          </div>
+          <p class="tiny">Your corrections also go into the compatibility rule base, so the next build of this kind starts closer to right.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="annot" id="sAnnot"></div>
+  </div></div>
+
+  <div id="modeDesktop" hidden>
+    <div class="dtabs">
+      <button class="dtab on" data-d="1">Landing page — first visit</button>
+      <button class="dtab" data-d="2">The build page — where she decides</button>
+      <label class="hiertoggle"><input type="checkbox" id="hierChk"> Show the layout hierarchy</label>
+    </div>
+
+    <div class="browser">
+      <div class="bchrome"><i></i><i></i><i></i><span class="addr">partpilot.no</span></div>
+      <div class="bbody" id="bbody">
+
+        <!-- DESKTOP 1 — LANDING -->
+        <div class="dsc on" data-d="1">
+          <nav class="wnav">
+            <span class="brand"><span class="mk"><svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M3 11.5 8 3l5 8.5" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M5.6 9.4h4.8" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></span>PartPilot</span>
+            <span class="wlinks">Guides · Build gallery · For specialists</span>
+            <button class="wbtn">Start my build</button>
+          </nav>
+
+          <div class="whero">
+            <span class="hmark">Most important · the main message to the target group</span>
+            <div>
+              <h2>Tell us what the PC is for.<br>We explain every part.</h2>
+              <p>Built for first-time builders. Three questions, no account, and a verified specialist checks the build before you spend anything.</p>
+              <div class="wcta"><button class="wbtn big">Start my build</button><button class="wbtn ghost">See an example build for 12 000 kr</button></div>
+              <p class="tiny">Free. We earn a commission from the retailer, never from you.</p>
+            </div>
+            <div class="wside">
+              <span class="hmark alt">A little less important · nudging, cf. the user journey</span>
+              <div class="sbox">
+                <div class="trust"><span class="avatar">★</span><div><b>4.8</b> from 1 240 checked builds</div></div>
+                <p style="font-size:13.4px;margin-top:9px">“I understood what I was buying for the first time. The reason under each part is what did it.”</p>
+                <p class="tiny" style="margin-top:6px">Sara N., first build, November</p>
+              </div>
+              <div class="sbox flat">
+                <b style="font-size:13.4px">Got a build link from a friend?</b>
+                <p class="tiny" style="margin-top:4px">Paste it here — it opens straight in the builder, nothing to sign up for.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="wsteps">
+            <div><span class="n">1</span><b>Say what it is for</b><p>Purpose, budget, and the parts you already own. Three questions.</p></div>
+            <div><span class="n">2</span><b>Read why each part is there</b><p>One line in plain language under every component, with a cheaper and a stronger alternative.</p></div>
+            <div><span class="n">3</span><b>A specialist checks it</b><p>A verified person answers within 24 hours before you spend a krone.</p></div>
+          </div>
+
+          <div class="wfoot">
+            <span class="hmark">Least important here · the other sides of the platform</span>
+            <div><b>Know your hardware?</b><p>Become a verified specialist. Build a public rating and reach beyond your local network.</p></div>
+            <div><b>Are you a retailer?</b><p>Receive customers who arrive with a complete, validated parts list and are ready to buy.</p></div>
+          </div>
+        </div>
+
+        <!-- DESKTOP 2 — BUILD -->
+        <div class="dsc" data-d="2">
+          <nav class="wnav">
+            <span class="brand"><span class="mk"><svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M3 11.5 8 3l5 8.5" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M5.6 9.4h4.8" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></span>PartPilot</span>
+            <span class="wlinks">Gaming with friends · 12 000 kr · keeping her monitor</span>
+            <button class="wbtn ghost">Save build</button>
+          </nav>
+
+          <div class="wbuild">
+            <div>
+              <span class="hmark">Most important · the explanation the whole concept rests on</span>
+              <h3 style="font-size:21px">Your build — 8 parts, 11 840 kr</h3>
+              <div class="rowline" style="margin:10px 0 14px"><span class="badge-ok">✓ Within budget</span><span class="badge-ai">◆ AI compatibility check</span><span class="badge-ok">✓ Checked by Marius H.</span></div>
+              <div class="wparts" id="wparts"></div>
+            </div>
+            <aside class="wbuy">
+              <span class="hmark alt">A little less important · the step that earns us money</span>
+              <div class="sbox">
+                <div class="rowline"><b style="font-size:15px">Total</b><b class="price" style="font-size:19px">11 840 kr</b></div>
+                <p class="tiny" style="margin-top:3px">160 kr under your budget</p>
+                <div style="border-top:1px solid var(--line2);margin:11px 0;padding-top:11px">
+                  <div class="rowline"><span style="font-size:13.4px">Komplett · 5 parts</span><span class="price">7 310 kr</span></div>
+                  <div class="rowline" style="margin-top:5px"><span style="font-size:13.4px">Proshop · 3 parts</span><span class="price">4 530 kr</span></div>
+                </div>
+                <button class="wbtn big" style="width:100%">Buy the parts</button>
+                <p class="tiny" style="margin-top:9px">PartPilot earns a commission from these retailers. It does not change your price and it does not decide which parts we recommend.</p>
+              </div>
+              <div class="sbox" style="border-color:#bfdcc8;background:#f7fcf8">
+                <div class="trust"><span class="avatar">MH</span><div><b>Marius H.</b> · verified<br><span class="tiny">4.9 ★ (212 checks) · answered in 5 h 20</span></div></div>
+                <p style="font-size:13.2px;margin-top:9px">“Good match for 1080p at 144 Hz. The power supply has room for a bigger graphics card in two years.”</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="dannot" id="dannot"></div>
+  </div>
+</section>
+
+<!-- ============ 3. DASHBOARD ============ -->
+<section class="view" id="dashboard">
+  <div class="lead">
+    <div class="eyebrow">Bonus · customer management</div>
+    <h1>PartPilot — platform management dashboard</h1>
+    <p>The group's 12-month model for 2027, with the operational layer underneath it: which specialists are behind the 24-hour promise, which buyers are stuck, and what the A/B test did to the completion rate in July. <span class="mockflag">▲ IS-116 group 9 · simulated data, not measurements</span></p>
+  </div>
+
+  <div class="periodbar">
+    <label for="period">Period</label>
+    <select id="period"></select>
+    <span class="note" id="periodNote"></span>
+  </div>
+
+  <div class="dash">
+    <div class="kpis" id="kpis"></div>
+
+    <div class="grid2">
+      <div class="card pane">
+        <header><h3 id="funnelTitle">Full-year conversion funnel</h3><span class="src">simulated · 2027</span></header>
+        <p class="cap">All five steps on one scale, so the shape is the real funnel. The line under each step is how many of the step above moved on.</p>
+        <div class="fnl" id="funnel"></div>
+        <div id="funnelLoss" style="border-top:1px solid var(--line2);margin-top:18px;padding-top:14px"></div>
+      </div>
+
+      <div class="card pane">
+        <header><h3>Seasonality: two peaks</h3><span class="src">monthly</span></header>
+        <p class="cap">August, when students arrive, and November–December, when the Black Friday and Christmas money is spent. Three separate scales, because sessions and purchases differ by a factor of twenty.</p>
+        <div id="season"></div>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div class="card pane">
+        <header><h3>Purchases and commission</h3><span class="src">retailer feed</span></header>
+        <p class="cap">The main payer's side of the platform: 2 377 confirmed purchases earned about 583 kr each. Two charts rather than two y-axes, so the shapes can be compared without one scale flattering the other.</p>
+        <div id="comm"></div>
+      </div>
+
+      <div class="card pane">
+        <header><h3>Guardrails against their targets</h3><span class="src">vs plan</span></header>
+        <p class="cap">Completion passed the 50% target in July and stayed there. Returns fell all year and still ended the year at 4.80%, above the 4% target — the one promise the platform is not keeping.</p>
+        <div id="guard"></div>
+      </div>
+    </div>
+
+    <div class="grid2b">
+      <div class="card pane">
+        <header><h3>A/B test · plain-language reasons</h3><span class="src">ran in June, rolled out 1 July</span></header>
+        <p class="cap">This is what the July step in the completion curve is: the test ran on the 1 189 builds started in June, and the winner went into the flow for everyone.</p>
+        <div class="abwrap">
+          <div class="abcard">
+            <div class="nm">A · specs only</div>
+            <div class="big">44.2%</div>
+            <div class="mt">595 builds started</div>
+            <div class="bar"><i style="width:44.2%;background:var(--s1)"></i></div>
+          </div>
+          <div class="abcard winner">
+            <div class="nm">B · one reason per part</div>
+            <div class="big">52.3%</div>
+            <div class="mt">594 builds started</div>
+            <div class="bar"><i style="width:52.3%;background:var(--s2)"></i></div>
+          </div>
+        </div>
+        <div class="sbox flat" style="margin-top:14px;border-radius:11px">
+          <div class="rowline"><b style="font-size:13.3px">Guardrail · parts returned</b><span class="st-chip st-ok">✓ A 6.1% · B 5.4%</span></div>
+          <p class="tiny" style="margin-top:6px">The sample size and the end date were fixed before the test started. B won on completion without pushing returns up, so from July the reason sits under every part and June's 44.4% becomes July's 50.0%.</p>
+        </div>
+        <div style="border-top:1px solid var(--line2);margin-top:16px;padding-top:13px">
+          <div class="note" style="font-weight:600;color:var(--ink2);margin-bottom:8px">Read alongside, not instead of</div>
+          <table><tbody>
+            <tr><td>Clicks to a retailer, per build started</td><td class="num" style="text-align:right">A 21.4%</td><td class="num" style="text-align:right">B 26.8%</td></tr>
+            <tr><td>Asked a specialist to check</td><td class="num" style="text-align:right">A 19.8%</td><td class="num" style="text-align:right">B 26.3%</td></tr>
+            <tr><td>Explanations opened</td><td class="num" style="text-align:right">A 31.0%</td><td class="num" style="text-align:right">B n/a</td></tr>
+          </tbody></table>
+          <p class="tiny" style="margin-top:9px">In B the reason is already on the screen, so there is nothing to open — which is the point of the test.</p>
+        </div>
+      </div>
+
+      <div class="card pane">
+        <header><h3>Where the 74 912 sessions came from</h3><span class="src">GA4 acquisition · 2027</span></header>
+        <p class="cap">Shared build links are counted on their own: they show whether the ambassador step at the end of the journey is feeding the attention step at the beginning.</p>
+        <div class="hbars" id="acq"></div>
+        <div style="border-top:1px solid var(--line2);margin-top:18px;padding-top:14px">
+          <div class="note" style="font-weight:600;color:var(--ink2);margin-bottom:9px">The queries that brought them — the part that matters more than the number</div>
+          <table>
+            <tbody>
+              <tr><td>“what parts do i need for a gaming pc”</td><td class="num" style="text-align:right">5 480</td><td style="width:102px;text-align:right"><span class="st-chip st-ok">✓ Our user</span></td></tr>
+              <tr><td>“gaming pc 12000 kr”</td><td class="num" style="text-align:right">3 470</td><td style="text-align:right"><span class="st-chip st-ok">✓ Our user</span></td></tr>
+              <tr><td>“is 16gb enough for gaming”</td><td class="num" style="text-align:right">2 450</td><td style="text-align:right"><span class="st-chip st-ok">✓ Our user</span></td></tr>
+              <tr><td>“rtx 4060 vs rx 7600 benchmark”</td><td class="num" style="text-align:right">1 760</td><td style="text-align:right"><span class="st-chip st-neu">Already knows</span></td></tr>
+            </tbody>
+          </table>
+          <p class="tiny" style="margin-top:9px">Somebody searching a part number already knows what they want and belongs to PCPartPicker. Somebody asking what they need is ours.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid2b">
+      <div class="card pane">
+        <header><h3>Specialist queue</h3><span class="src">December, live</span></header>
+        <p class="cap">The 24-hour KPI is a median, and a median sitting exactly on the promise means half the buyers are waiting longer than we told them. In the two peak months it is the queue, not the explanations, that loses builds.</p>
+        <table>
+          <thead><tr><th>Specialist</th><th>Waiting</th><th>Median answer</th><th>Rating</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td><span class="who"><span class="av">OP</span>Oleg P.</span></td><td class="num">2</td><td class="num">9 h 05</td><td class="num">4.8</td><td><span class="st-chip st-ok">✓ Within 24 h</span></td></tr>
+            <tr><td><span class="who"><span class="av">MH</span>Marius H.</span></td><td class="num">6</td><td class="num">11 h 20</td><td class="num">4.9</td><td><span class="st-chip st-ok">✓ Within 24 h</span></td></tr>
+            <tr><td><span class="who"><span class="av">IS</span>Ingrid S.</span></td><td class="num">14</td><td class="num">26 h 40</td><td class="num">4.7</td><td><span class="st-chip st-warn">▲ Over the promise</span></td></tr>
+            <tr><td><span class="who"><span class="av">TB</span>Thea B.</span></td><td class="num">23</td><td class="num">41 h 15</td><td class="num">4.5</td><td><span class="st-chip st-bad">■ Losing builds</span></td></tr>
+            <tr><td><span class="who"><span class="av">◆</span>Automatic pre-check</span></td><td class="num">—</td><td class="num">8 s</td><td class="num">—</td><td><span class="st-chip st-neu">41% of builds</span></td></tr>
+          </tbody>
+        </table>
+        <p class="tiny" style="margin-top:11px">Recruiting specialists before August and November is the cheapest thing on this page: it costs no development and it moves the only guardrail that is still red.</p>
+      </div>
+
+      <div class="card pane">
+        <header><h3>Customers in the journey</h3><span class="src">last 7 days</span></header>
+        <p class="cap">Who is where, and what the next nudge should be. A saved build that goes quiet for five days is the one worth a reminder.</p>
+        <table>
+          <thead><tr><th>Build</th><th>Stage</th><th>Value</th><th>Specialist</th><th>Next nudge</th></tr></thead>
+          <tbody>
+            <tr><td><b>7KQ2</b> · Sara N.</td><td><span class="st-chip st-ok">Loyalty</span></td><td class="num">11 840</td><td>Marius H.</td><td>Ask for a gallery post</td></tr>
+            <tr><td><b>9MT8</b> · Jonas B.</td><td><span class="st-chip st-neu">Preference</span></td><td class="num">15 200</td><td>Ingrid S.</td><td>Waiting 29 h — over the promise</td></tr>
+            <tr><td><b>4PL1</b> · Amina K.</td><td><span class="st-chip st-neu">Assessment</span></td><td class="num">9 400</td><td>—</td><td>Left at the GPU explanation</td></tr>
+            <tr><td><b>2RX5</b> · Henrik D.</td><td><span class="st-chip st-warn">Action, stalled</span></td><td class="num">13 050</td><td>Oleg P.</td><td>Clicked, did not buy — price alert</td></tr>
+            <tr><td><b>8VC3</b> · Lise M.</td><td><span class="st-chip st-bad">Returned a part</span></td><td class="num">10 760</td><td>Thea B.</td><td>Wrong case size — fix the rule</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <p class="foot">Figures follow the group's 12-month model for 2027: 74 912 sessions, 26 783 builds started, 13 239 completed, 7 181 clicks to a retailer, 2 377 confirmed purchases, about 1,4 M NOK in commission, a 4,80% return rate and a 24-hour median validation wait. Simulated throughout. The measures themselves come from Table 5 of the conversion plan: acquisition, behaviour and conversion.</p>
+</section>
+
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>
